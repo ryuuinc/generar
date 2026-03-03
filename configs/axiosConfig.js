@@ -1,4 +1,4 @@
-const { SocksProxyAgent } = require('socks-proxy-agent')
+import { SocksProxyAgent } from 'socks-proxy-agent'
 
 let axiosConfig = {
     headers: {
@@ -14,4 +14,4 @@ if (process.env.PRODUCTION != 'true') {
     })
 }
 
-module.exports = axiosConfig
+export default axiosConfig
