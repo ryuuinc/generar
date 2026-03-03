@@ -1,16 +1,16 @@
 # builder
 FROM alpine:latest AS builder
 WORKDIR /app
-RUN apk add --no-cache nodejs npm
+RUN apk add --no-cache nodejs pnpm
 COPY package*.json ./
-RUN npm ci --production
+RUN pnpm i
 
 # generar
 FROM alpine:latest
 WORKDIR /generar
-RUN apk add --no-cache nodejs npm
+RUN apk add --no-cache nodejs pnpm
 COPY --from=builder /app ./
 COPY lib ./lib
 COPY configs ./configs
 EXPOSE 3000
-CMD ["npm", "start"]
+CMD ["pnpm", "start"]

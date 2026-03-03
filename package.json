@@ -1,23 +1,27 @@
 {
-  "name": "generar",
-  "description": "A quick tool to generate proxy client config",
-  "version": "0.0.1",
-  "author": "Kaiei Chu <ryuuinc@gmail.com>",
-  "homepage": "https://github.com/ryuuinc/generar",
-  "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/ryuuinc/generar.git"
-  },
-  "scripts": {
-    "start": "node lib/index.js"
-  },
-  "dependencies": {
-    "@koa/router": "^12.0.0",
-    "axios": "^1.1.3",
-    "dotenv": "^16.0.2",
-    "koa": "^2.13.4",
-    "socks-proxy-agent": "^7.0.0",
-    "yaml": "^2.1.1"
-  }
+    "name": "generar",
+    "description": "A quick tool to generate proxy client config",
+    "version": "0.0.1",
+    "author": "Kaiei Chu <ryuuinc@gmail.com>",
+    "type": "module",
+    "homepage": "https://github.com/ryuuinc/generar",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/ryuuinc/generar.git"
+    },
+    "scripts": {
+        "start": "node lib/index.js"
+    },
+    "dependencies": {
+        "@koa/router": "^12.0.2",
+        "axios": "^1.13.6",
+        "dotenv": "^16.6.1",
+        "koa": "^2.16.4",
+        "socks-proxy-agent": "^7.0.0",
+        "yaml": "^2.8.2"
+    },
+    "devDependencies": {
+        "prettier": "^3.8.1"
+    }
 }
