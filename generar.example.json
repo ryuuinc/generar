@@ -1,0 +1,50 @@
+{
+  "baseUrl": "https://your-domain.example/generar",
+  "nodeMode": "custom",
+  "nodes": [
+    {
+      "type": "vmess",
+      "name": "自建节点",
+      "server": "203.0.113.10",
+      "port": 443,
+      "uuid": "replace-me",
+      "alterId": 0,
+      "cipher": "none",
+      "udp": false,
+      "tls": true,
+      "skip-cert-verify": true,
+      "network": "ws",
+      "ws-opts": {
+        "path": "/replace-me",
+        "headers": {
+          "Host": "replace-me.example.com"
+        }
+      }
+    }
+  ],
+  "servers": [
+    {
+      "id": "cc-raw",
+      "name": "CordCloud",
+      "format": "raw",
+      "url": "https://subscription.example.com/cc-raw",
+      "fileName": "Node.txt"
+    },
+    {
+      "id": "cc-yaml",
+      "name": "CordCloud",
+      "format": "yaml",
+      "url": "https://subscription.example.com/cc-yaml",
+      "fileName": "Node.yaml"
+    }
+  ],
+  "configs": [
+    {
+      "id": "quantumultx",
+      "name": "Quantumult X",
+      "url": "https://your-gist.example/admin/<gist-id>.json",
+      "fileName": "QuantumultX.conf",
+      "serverId": "cc-yaml"
+    }
+  ]
+}
