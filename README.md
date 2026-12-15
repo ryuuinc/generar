@@ -153,8 +153,7 @@ docker run --rm -p 3000:3000 \
 
 ```text
 DOCKERHUB_USERNAME=xxxx
-DOCKERHUB_IMAGENAME=owner/repository
 DOCKERHUB_TOKEN=xxxx
 ```
 
-`DOCKERHUB_IMAGENAME` 只填写仓库名，不要包含 `:tag`。
+镜像名自动使用 `<DOCKERHUB_USERNAME>/<GitHub 仓库名>`，不要再配置带 `:tag` 的镜像名 Secret。
