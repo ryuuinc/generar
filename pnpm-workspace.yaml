@@ -1,0 +1,6 @@
+packages:
+  - .
+
+# Patched transitive dependency used by socks-proxy-agent.
+overrides:
+  ip-address: ^10.7.7
